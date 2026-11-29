@@ -1,0 +1,41 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+            {
+                "when": "Iron Mech",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "item/fun/toys/iron_mech"
+                }
+            },
+            {
+            "when": "Gold Mech",
+            "model": {
+                "type": "minecraft:model",
+                "model": "item/fun/toys/gold_mech"
+            }
+            },
+            {
+            "when": "Diamond Mech",
+            "model": {
+                "type": "minecraft:model",
+                "model": "item/fun/toys/diamond_mech"
+            }
+            },
+            {
+            "when": "Netherite Mech",
+            "model": {
+                "type": "minecraft:model",
+                "model": "item/fun/toys/netherite_mech"
+            }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/prismarine_shard"
+        }
+    }
+}
