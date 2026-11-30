@@ -1,8 +1,6 @@
 {
   "parent": "minecraft:block/flower_pot_cross",
   "textures": {
-    "plant": "item/block/edelweiss",
-    "dirt": "minecraft:block/dirt",
-    "pot": "minecraft:block/flower_pot"
+    "plant": "minecraft:block/edelweiss"
   }
 }
